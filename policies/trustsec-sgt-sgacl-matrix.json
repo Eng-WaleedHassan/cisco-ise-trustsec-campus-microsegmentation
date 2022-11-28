@@ -1,0 +1,66 @@
+{
+  "sgtRegistry": [
+    {
+      "sgt": 4,
+      "name": "Employees",
+      "description": "802.1X EAP-TLS Domain Workstations"
+    },
+    {
+      "sgt": 10,
+      "name": "IT_Admins",
+      "description": "Privileged Admin Workstations"
+    },
+    {
+      "sgt": 20,
+      "name": "Prod_Servers",
+      "description": "Core Datacenter Servers"
+    },
+    {
+      "sgt": 30,
+      "name": "Managed_Printers_IoT",
+      "description": "Profiled MAB Printers & Scanners"
+    },
+    {
+      "sgt": 50,
+      "name": "Guests",
+      "description": "Sponsored Guest Wireless/Wired"
+    },
+    {
+      "sgt": 255,
+      "name": "Quarantine",
+      "description": "Non-Compliant / Compromised Endpoints"
+    }
+  ],
+  "sgaclMatrix": [
+    {
+      "src": "Employees",
+      "dst": "Prod_Servers",
+      "action": "PERMIT_APP_PORTS_ONLY"
+    },
+    {
+      "src": "Employees",
+      "dst": "Employees",
+      "action": "DENY_PEER_TO_PEER_SMB_RDP"
+    },
+    {
+      "src": "IT_Admins",
+      "dst": "Prod_Servers",
+      "action": "PERMIT_ADMIN_JUMP"
+    },
+    {
+      "src": "Managed_Printers_IoT",
+      "dst": "Prod_Servers",
+      "action": "DENY_ALL_EXCEPT_PRINT_SPOOLER"
+    },
+    {
+      "src": "Guests",
+      "dst": "Prod_Servers",
+      "action": "DENY_ALL"
+    },
+    {
+      "src": "Quarantine",
+      "dst": "ANY",
+      "action": "DENY_ALL_EXCEPT_REMEDIATION"
+    }
+  ]
+}
