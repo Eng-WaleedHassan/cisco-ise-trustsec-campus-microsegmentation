@@ -1,0 +1,34 @@
+[
+  {
+    "mac": "00:50:56:AA:10:01",
+    "switch": "ACC-FL1-SW01",
+    "port": "Gi1/0/5",
+    "auth_method": "EAP-TLS",
+    "sgt": "Employees",
+    "status": "Authenticated"
+  },
+  {
+    "mac": "00:50:56:AA:10:02",
+    "switch": "ACC-FL1-SW01",
+    "port": "Gi1/0/8",
+    "auth_method": "MAB",
+    "sgt": "Managed_Printers_IoT",
+    "status": "Authenticated"
+  },
+  {
+    "mac": "00:50:56:AA:10:03",
+    "switch": "ACC-FL2-SW03",
+    "port": "Gi1/0/14",
+    "auth_method": "EAP-TLS",
+    "sgt": "Quarantine",
+    "status": "PostureNonCompliant"
+  },
+  {
+    "mac": "00:50:56:AA:10:04",
+    "switch": "ACC-FL2-SW03",
+    "port": "Gi1/0/22",
+    "auth_method": "MAB",
+    "sgt": "",
+    "status": "Failed"
+  }
+]
